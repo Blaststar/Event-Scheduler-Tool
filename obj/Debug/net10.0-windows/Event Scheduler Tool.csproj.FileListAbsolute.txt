@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\bin\Debug\net10.0-windows\Event Scheduler Tool.exe
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\bin\Debug\net10.0-windows\Event Scheduler Tool.deps.json
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\bin\Debug\net10.0-windows\Event Scheduler Tool.runtimeconfig.json
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\bin\Debug\net10.0-windows\Event Scheduler Tool.dll
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\bin\Debug\net10.0-windows\Event Scheduler Tool.pdb
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\obj\Debug\net10.0-windows\Event Scheduler Tool.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\obj\Debug\net10.0-windows\Event Scheduler Tool.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\obj\Debug\net10.0-windows\Event Scheduler Tool.AssemblyInfo.cs
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\obj\Debug\net10.0-windows\Event Scheduler Tool.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\obj\Debug\net10.0-windows\Event Scheduler Tool.dll
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\obj\Debug\net10.0-windows\refint\Event Scheduler Tool.dll
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\obj\Debug\net10.0-windows\Event Scheduler Tool.pdb
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\obj\Debug\net10.0-windows\Event Scheduler Tool.genruntimeconfig.cache
+C:\Users\user\Desktop\Projects\C# Scheduler\Event Scheduler Tool\obj\Debug\net10.0-windows\ref\Event Scheduler Tool.dll
