@@ -56,7 +56,7 @@ static class Program
             {
                 Console.WriteLine("\n  Upcoming Events:");
                 foreach (var ev in upcoming)
-                    Console.WriteLine($"    • {ev.TriggerTime:MMM dd, yyyy hh:mm tt}  —  {ev.Description}");
+                    Console.WriteLine($"    {ev.TriggerTime:MMM dd, yyyy hh:mm tt}  —  {ev.Description}");
             }
             else
             {
